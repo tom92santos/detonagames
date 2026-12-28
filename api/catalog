@@ -52,7 +52,11 @@
       "sha256": "ad7ca9bb552835637800b013885a08c31524a83b81ac429a8119324d66b22edd",
       "package_url": "packages/god-of-war-ragnarok.zip",
       "cover_url": "packages/god-of-war-ragnarok-cover.jpg",
-      "updated_at": "2026-12-27T11:02:50Z"
+      "updated_at": "2026-12-27T11:02:50Z",
+      "package_parts": [
+        "packages/god-of-war-ragnarok.zip.part1",
+        "packages/god-of-war-ragnarok.zip.part2"
+      ]
     },
     {
       "id": "spider-man-2",
