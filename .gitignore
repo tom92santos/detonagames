@@ -1,0 +1,7 @@
+# Nunca subir segredos nem lixo local
+.admin-password.txt
+*password*
+*secret*
+*.db
+__pycache__/
+.DS_Store
