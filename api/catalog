@@ -134,16 +134,21 @@
     },
     {
       "id": "zelda-ocarina-of-time",
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "description": "New Game normal · 100% · criança e adulto",
-      "pages": 97,
-      "photos": 55,
-      "version": 1,
-      "size": 3402764,
-      "sha256": "a74dc595b2d113fa62abf145e7a8bc64947db5ffdc3900ffeb3c99fa5bb8623e",
+      "title": "The Legend of Zelda: Ocarina of Time — Remake",
+      "description": "Remake Nintendo Switch 2 (2026) · 100% · criança e adulto",
+      "pages": 80,
+      "photos": 59,
+      "version": 2,
+      "size": 8425593,
+      "sha256": "b31964af173984c4b08695082f2c6b30f1c9d18146e08db1f6178d7bc092c99d",
       "package_url": "packages/zelda-ocarina-of-time.zip",
       "cover_url": "packages/zelda-ocarina-of-time-cover.jpg",
-      "updated_at": "2027-01-02T14:58:21Z"
+      "updated_at": "2027-01-02T15:11:33Z",
+      "package_parts": [
+        "packages/zelda-ocarina-of-time.zip.part1",
+        "packages/zelda-ocarina-of-time.zip.part2",
+        "packages/zelda-ocarina-of-time.zip.part3"
+      ]
     }
   ]
 }
